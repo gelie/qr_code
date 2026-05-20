@@ -1,0 +1,6 @@
+<div id="result">
+  <img src="{{ url_for('static', path='qr_code.png') }}?t={{ range(100000)|random }}" alt="QR code" />
+
+  <!-- <img src="{{ url_for('static', path='qr_code.png') }}" alt="QR code" /> -->
+  <!-- <a hx-get="/" hx-target="body" role="button">Clear QR code</a> -->
+</div>
