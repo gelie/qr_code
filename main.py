@@ -78,7 +78,7 @@ async def generate_code(url: str):
     draw.rounded_rectangle(bb, radius=radius + 2, outline=border_color, width=1)
 
     combined.save(output_path)
-    # return
+    return
 
 
 async def clear_file():
