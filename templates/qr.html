@@ -1,5 +1,5 @@
 <div id="result">
-  <img src="{{ url_for('static', path='qr_code.png') }}?t={{ range(100000)|random }}" alt="QR code" />
-  <!-- <img src="{{ url_for('static', path='qr_code.png') }}" alt="QR code" /> -->
-  <!-- <a hx-get="/" hx-target="body" role="button">Clear QR code</a> -->
+  <img src="{{ url_for('static', path='codes/' ~ filename) }}" alt="QR code" />
+  <a href="{{ url_for('static', path='codes/' ~ filename) }}" download="{{ filename }}" role="button"
+    class="secondary outline">Download QR code</a>
 </div>
